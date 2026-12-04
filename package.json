@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-storymaker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fotos": "node scripts/otimizar-fotos.js && node scripts/otimizar-videos.js",
+    "predev": "npm run fotos",
+    "dev": "vite",
+    "prebuild": "npm run fotos",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/jost": "^5.3.0",
+    "embla-carousel-react": "^8.6.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.1"
+  }
+}
